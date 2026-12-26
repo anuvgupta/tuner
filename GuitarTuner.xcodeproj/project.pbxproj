@@ -1,0 +1,435 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		031F4F5CB2866D3316414C12 /* MicrophoneInput.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FDF28711E38805ED71344D6 /* MicrophoneInput.swift */; };
+		0B55396D70204D3E1F18563A /* TunerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04CBB702E81A128468278949 /* TunerTests.swift */; };
+		1BE5DE804700430C44E03476 /* AudioInput.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CE0E033F840A6235A9CCC8A /* AudioInput.swift */; };
+		22930615D4D304635F561209 /* MicrophoneInput.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FDF28711E38805ED71344D6 /* MicrophoneInput.swift */; };
+		491F5CF418D720EF5F02307D /* TunerModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B7838342B685E8626CB7E88 /* TunerModel.swift */; };
+		6ACE38696FB3CD4860472D0C /* Music.swift in Sources */ = {isa = PBXBuildFile; fileRef = 792BD3B0E2B50B99C01A75A3 /* Music.swift */; };
+		796561701AEF7E88C4ED7B5E /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E152F92F7E5EA76D975429E /* ContentView.swift */; };
+		8EEB860C3A4047A30B6CABC1 /* GuitarTunerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55BCD990008CEA43FEF76772 /* GuitarTunerApp.swift */; };
+		9C417AE2ABE813140E31D8AF /* PitchDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C11B2579D7F1C543D8264B4 /* PitchDetector.swift */; };
+		A3E130E115C803157CBF3D24 /* AudioInput.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CE0E033F840A6235A9CCC8A /* AudioInput.swift */; };
+		C7204F1C10E24A2CD5A00BF5 /* Music.swift in Sources */ = {isa = PBXBuildFile; fileRef = 792BD3B0E2B50B99C01A75A3 /* Music.swift */; };
+		CAD6653DAAC636A552A5DD71 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E152F92F7E5EA76D975429E /* ContentView.swift */; };
+		EE259F35535E83B71527D56D /* TunerModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B7838342B685E8626CB7E88 /* TunerModel.swift */; };
+		F114E8724E6BD8040705AD26 /* PitchDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C11B2579D7F1C543D8264B4 /* PitchDetector.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		04CBB702E81A128468278949 /* TunerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TunerTests.swift; sourceTree = "<group>"; };
+		2B7838342B685E8626CB7E88 /* TunerModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TunerModel.swift; sourceTree = "<group>"; };
+		3C11B2579D7F1C543D8264B4 /* PitchDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PitchDetector.swift; sourceTree = "<group>"; };
+		4CE0E033F840A6235A9CCC8A /* AudioInput.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioInput.swift; sourceTree = "<group>"; };
+		509D6EA16033D7A5226150F4 /* GuitarTunerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GuitarTunerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		55BCD990008CEA43FEF76772 /* GuitarTunerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuitarTunerApp.swift; sourceTree = "<group>"; };
+		6E152F92F7E5EA76D975429E /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		74B40E914D97C4566C8D8C00 /* GuitarTuner.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = GuitarTuner.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		792BD3B0E2B50B99C01A75A3 /* Music.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Music.swift; sourceTree = "<group>"; };
+		8FDF28711E38805ED71344D6 /* MicrophoneInput.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MicrophoneInput.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		095236BC9DD742DE17AE303A /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				04CBB702E81A128468278949 /* TunerTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		31D0439B9CB12D54AA7BC235 = {
+			isa = PBXGroup;
+			children = (
+				8FB4BECD4149A665C008ED3E /* Sources */,
+				095236BC9DD742DE17AE303A /* Tests */,
+				E3C522A092D514C0484EB3BA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		8FB4BECD4149A665C008ED3E /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				4CE0E033F840A6235A9CCC8A /* AudioInput.swift */,
+				6E152F92F7E5EA76D975429E /* ContentView.swift */,
+				55BCD990008CEA43FEF76772 /* GuitarTunerApp.swift */,
+				8FDF28711E38805ED71344D6 /* MicrophoneInput.swift */,
+				792BD3B0E2B50B99C01A75A3 /* Music.swift */,
+				3C11B2579D7F1C543D8264B4 /* PitchDetector.swift */,
+				2B7838342B685E8626CB7E88 /* TunerModel.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		E3C522A092D514C0484EB3BA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				74B40E914D97C4566C8D8C00 /* GuitarTuner.app */,
+				509D6EA16033D7A5226150F4 /* GuitarTunerTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		72C3FFA4274BF638F5AAF47B /* GuitarTuner */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C56E78DB01073277A2B94899 /* Build configuration list for PBXNativeTarget "GuitarTuner" */;
+			buildPhases = (
+				2B34ED1DFB249A853DDE9272 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GuitarTuner;
+			packageProductDependencies = (
+			);
+			productName = GuitarTuner;
+			productReference = 74B40E914D97C4566C8D8C00 /* GuitarTuner.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A6482C92107C42EDFEDD602B /* GuitarTunerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0291D6ED5992BF5403C9795B /* Build configuration list for PBXNativeTarget "GuitarTunerTests" */;
+			buildPhases = (
+				3CC0C906ECFA90E91CD4C039 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GuitarTunerTests;
+			packageProductDependencies = (
+			);
+			productName = GuitarTunerTests;
+			productReference = 509D6EA16033D7A5226150F4 /* GuitarTunerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DD69F2A6D4CEA586F500B75F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					72C3FFA4274BF638F5AAF47B = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 80244E23F1D8B52E093B229B /* Build configuration list for PBXProject "GuitarTuner" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 31D0439B9CB12D54AA7BC235;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = E3C522A092D514C0484EB3BA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				72C3FFA4274BF638F5AAF47B /* GuitarTuner */,
+				A6482C92107C42EDFEDD602B /* GuitarTunerTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2B34ED1DFB249A853DDE9272 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1BE5DE804700430C44E03476 /* AudioInput.swift in Sources */,
+				CAD6653DAAC636A552A5DD71 /* ContentView.swift in Sources */,
+				8EEB860C3A4047A30B6CABC1 /* GuitarTunerApp.swift in Sources */,
+				031F4F5CB2866D3316414C12 /* MicrophoneInput.swift in Sources */,
+				6ACE38696FB3CD4860472D0C /* Music.swift in Sources */,
+				F114E8724E6BD8040705AD26 /* PitchDetector.swift in Sources */,
+				491F5CF418D720EF5F02307D /* TunerModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3CC0C906ECFA90E91CD4C039 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A3E130E115C803157CBF3D24 /* AudioInput.swift in Sources */,
+				796561701AEF7E88C4ED7B5E /* ContentView.swift in Sources */,
+				22930615D4D304635F561209 /* MicrophoneInput.swift in Sources */,
+				C7204F1C10E24A2CD5A00BF5 /* Music.swift in Sources */,
+				9C417AE2ABE813140E31D8AF /* PitchDetector.swift in Sources */,
+				EE259F35535E83B71527D56D /* TunerModel.swift in Sources */,
+				0B55396D70204D3E1F18563A /* TunerTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		18DE5506B369C2BD098B4F3A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		1F453E2C658F0AF25A3FC655 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.anuvgupta.GuitarTunerTests;
+				SDKROOT = macosx;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Debug;
+		};
+		22F59F5869132D422F8B5252 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = Support/macOS.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Guitar Tuner";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Guitar Tuner listens to your guitar to work out its pitch. Audio is never recorded or sent anywhere.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.anuvgupta.tuner;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		30F09622EB606552D904695B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.anuvgupta.GuitarTunerTests;
+				SDKROOT = macosx;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		C6F047EB4F4B27EC75AC35A5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		FA954F34365A608C99561C24 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = Support/macOS.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Guitar Tuner";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Guitar Tuner listens to your guitar to work out its pitch. Audio is never recorded or sent anywhere.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.anuvgupta.tuner;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0291D6ED5992BF5403C9795B /* Build configuration list for PBXNativeTarget "GuitarTunerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1F453E2C658F0AF25A3FC655 /* Debug */,
+				30F09622EB606552D904695B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		80244E23F1D8B52E093B229B /* Build configuration list for PBXProject "GuitarTuner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C6F047EB4F4B27EC75AC35A5 /* Debug */,
+				18DE5506B369C2BD098B4F3A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C56E78DB01073277A2B94899 /* Build configuration list for PBXNativeTarget "GuitarTuner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				22F59F5869132D422F8B5252 /* Debug */,
+				FA954F34365A608C99561C24 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = DD69F2A6D4CEA586F500B75F /* Project object */;
+}
