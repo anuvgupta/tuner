@@ -7,8 +7,8 @@ options:
 settings:
   base:
     SWIFT_VERSION: "5.0"
-    MARKETING_VERSION: "1.0.0"
-    CURRENT_PROJECT_VERSION: "1"
+    MARKETING_VERSION: "1.0.1"
+    CURRENT_PROJECT_VERSION: "2"
 targets:
   GuitarTuner:
     type: application
@@ -21,6 +21,9 @@ targets:
         GENERATE_INFOPLIST_FILE: YES
         INFOPLIST_KEY_CFBundleDisplayName: Guitar Tuner
         INFOPLIST_KEY_NSMicrophoneUsageDescription: Guitar Tuner listens to your guitar to work out its pitch. Audio is never recorded or sent anywhere.
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        TARGETED_DEVICE_FAMILY: "1,2"
+        INFOPLIST_KEY_ITSAppUsesNonExemptEncryption: NO
         INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.music
         INFOPLIST_KEY_UILaunchScreen_Generation: YES
         INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
@@ -35,7 +38,7 @@ targets:
     sources:
       - Tests
       - path: Sources
-        excludes: [GuitarTunerApp.swift]
+        excludes: [GuitarTunerApp.swift, Assets.xcassets, PrivacyInfo.xcprivacy]
     settings:
       base:
         GENERATE_INFOPLIST_FILE: YES
