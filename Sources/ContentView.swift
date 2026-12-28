@@ -43,6 +43,7 @@ struct ContentView: View {
             }
             .pickerStyle(.menu)
             .labelsHidden()
+            .fixedSize()
         }
         .font(.callout)
     }
